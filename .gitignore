@@ -5,6 +5,7 @@
 
 # Next.js
 /.next/
+/.open-next/
 /out/
 
 # Production
@@ -22,6 +23,9 @@ yarn-error.log*
 # Local env
 .env
 .env*.local
+
+# Avoid npm v11 (Windows) vs npm v10 (Cloudflare Linux) lockfile EUSAGE mismatch
+/package-lock.json
 
 # Large original upload media (preserved locally, not committed to bloat Git)
 /assets/originals/videos/
