@@ -8,6 +8,7 @@
     "start": "next start",
     "lint": "next lint",
     "typecheck": "tsc --noEmit",
+    "deploy": "opennextjs-cloudflare build && opennextjs-cloudflare deploy",
     "assets:inventory": "node scripts/inventory-assets.mjs",
     "assets:optimise": "node scripts/optimise-media.mjs",
     "assets:verify": "node scripts/verify-assets.mjs"
@@ -36,6 +37,6 @@
     "eslint-config-next": "^15.3.0",
     "tailwindcss": "^4.1.6",
     "typescript": "^5.8.3",
-    "wrangler": "^4.176.2"
+    "wrangler": "^4.177.0"
   }
 }
